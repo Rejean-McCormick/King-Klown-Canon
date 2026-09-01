@@ -1,0 +1,85 @@
+[
+  {
+    "id": "W_PI13",
+    "title": "Pi v13",
+    "status": "source-current",
+    "role": "Pi mechanism/cosmological substrate",
+    "path": "CORPUS/pi/Pi_v13.md"
+  },
+  {
+    "id": "W_MYTHOS",
+    "title": "Mythos / Mystères de Pi",
+    "status": "source-corpus",
+    "role": "divine encounters",
+    "path": "CORPUS/mythos-gods/"
+  },
+  {
+    "id": "W_PLATFORM",
+    "title": "Plateforme de la connaissance",
+    "status": "source-corpus",
+    "role": "divine composition/mandate",
+    "path": "CORPUS/platform-of-knowledge/platform-of-knowledge_source.md"
+  },
+  {
+    "id": "W_COLIN",
+    "title": "Colin Row",
+    "status": "source-with-superseded-point",
+    "role": "prison/systemic exclusion",
+    "path": "CORPUS/colin-row/"
+  },
+  {
+    "id": "W_NINJA",
+    "title": "Ninja Arc-en-ciel",
+    "status": "source-corpus",
+    "role": "weak prior manifestation/departure motif",
+    "path": "CORPUS/ninja-arc-en-ciel/"
+  },
+  {
+    "id": "W_HW",
+    "title": "Hello World — Autopsie d'un Clown Royal",
+    "status": "source-current-with-later-clarification",
+    "role": "analytical post-mortem/provenance",
+    "path": "CORPUS/hello-world/current-canon/"
+  },
+  {
+    "id": "W_HR",
+    "title": "Hacking Reality",
+    "status": "curated-source",
+    "role": "Christ function/persona/hacking",
+    "path": "CORPUS/hacking-reality/selected_KK_extracts.md"
+  },
+  {
+    "id": "W_LB",
+    "title": "Lumière blanche",
+    "status": "missing-source",
+    "role": "incarnation continuity rules"
+  },
+  {
+    "id": "W_KONV",
+    "title": "Konvergence",
+    "status": "source-corpus",
+    "role": "modern articulation/Rejean/Colin/Kristal Farms",
+    "path": "CORPUS/konvergence/Konvergence_v4_FR_source.pdf"
+  },
+  {
+    "id": "W_MACHINE",
+    "title": "La Machine à rires",
+    "status": "source-corpus",
+    "role": "autonomy/non-dependence",
+    "path": "CORPUS/machine-a-rires/description_complete_source.md"
+  },
+  {
+    "id": "W_ASILE",
+    "title": "L'Asile",
+    "status": "source-corpus",
+    "role": "anti-capture/non-domination",
+    "path": "CORPUS/asile/asile_v2_source.md"
+  },
+  {
+    "id": "W_RAOUL",
+    "title": "Chansons pour Raoul",
+    "status": "missing-full-source",
+    "role": "paternity/transmission",
+    "path": "CORPUS/raoul/README.md"
+  }
+]

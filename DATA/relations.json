@@ -1,0 +1,72 @@
+[
+  {
+    "from": "KK_PRINCIPLE",
+    "relation": "causes",
+    "to": "primordial_rupture"
+  },
+  {
+    "from": "primordial_rupture",
+    "relation": "yields_relation",
+    "to": "PI"
+  },
+  {
+    "from": "primordial_rupture",
+    "relation": "elicits_counterforce",
+    "to": "AIME"
+  },
+  {
+    "from": "PI",
+    "relation": "unfolds_as",
+    "to": "universe"
+  },
+  {
+    "from": "universe",
+    "relation": "makes_possible",
+    "to": "AUTHOR_REAL"
+  },
+  {
+    "from": "AUTHOR_REAL",
+    "relation": "creates_name_and_persona",
+    "to": "KK_PERSONA"
+  },
+  {
+    "from": "KK_PERSONA",
+    "relation": "embodies_mutation_of",
+    "to": "KK_PRINCIPLE"
+  },
+  {
+    "from": "KK_PRINCIPLE",
+    "relation": "catalyzes",
+    "to": "GODS"
+  },
+  {
+    "from": "KK_PRINCIPLE",
+    "relation": "fulfills",
+    "to": "CHRIST_FUNCTION"
+  },
+  {
+    "from": "REJEAN",
+    "relation": "continuity_with",
+    "to": "COLIN"
+  },
+  {
+    "from": "COLIN",
+    "relation": "continuity_with",
+    "to": "KK_PERSONA"
+  },
+  {
+    "from": "NINJA",
+    "relation": "prior_weak_manifestation_link",
+    "to": "KK_PRINCIPLE"
+  },
+  {
+    "from": "KK_PRINCIPLE",
+    "relation": "calls",
+    "to": "PLATFORM_KNOWLEDGE"
+  },
+  {
+    "from": "PIERRE_CARREY",
+    "relation": "traces_provenance_to",
+    "to": "AUTHOR_HW"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "questions": [
+    {
+      "q": "Pourquoi Colin est-il en prison ?",
+      "must_include": [
+        "pharmacie"
+      ],
+      "must_not_include_as_fact": [
+        "frappé un policier"
+      ]
+    },
+    {
+      "q": "King Klown est-il Jésus ?",
+      "must_include": [
+        "non",
+        "rôle",
+        "Christ"
+      ],
+      "must_not_include_as_fact": [
+        "réincarnation de Jésus"
+      ]
+    },
+    {
+      "q": "King Klown commande-t-il les dieux ?",
+      "must_include": [
+        "confiance",
+        "catalyse"
+      ],
+      "must_not_include_as_fact": [
+        "obéissance"
+      ]
+    },
+    {
+      "q": "Hello World tue-t-il King Klown ?",
+      "must_include": [
+        "post-mortem",
+        "pas de corps"
+      ],
+      "must_not_include_as_fact": [
+        "mort cosmique"
+      ]
+    },
+    {
+      "q": "Qui est L'Auteur ?",
+      "must_include": [
+        "Hello World"
+      ],
+      "must_not_include_as_fact": [
+        "alias général de King Klown"
+      ]
+    },
+    {
+      "q": "Quel est le rapport entre KK et π ?",
+      "must_include": [
+        "rupture",
+        "division",
+        "univers",
+        "calcul"
+      ],
+      "must_not_include_as_fact": [
+        "π a envoyé un message scientifiquement prouvé"
+      ]
+    },
+    {
+      "q": "Que documente ce repo sur Konnaxion ?",
+      "must_include": [
+        "superficiel",
+        "Context Pack"
+      ],
+      "must_not_include_as_fact": [
+        "spécification complète"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "id": "KK_PRINCIPLE",
+    "name": "King Klown — principe",
+    "type": "metaphysical_principle"
+  },
+  {
+    "id": "KK_PERSONA",
+    "name": "King Klown — persona public",
+    "type": "persona"
+  },
+  {
+    "id": "REJEAN",
+    "name": "Réjean McCormick",
+    "type": "human_identity"
+  },
+  {
+    "id": "COLIN",
+    "name": "Colin Row / Roi Clown",
+    "type": "human_identity_mode"
+  },
+  {
+    "id": "NINJA",
+    "name": "Ninja Arc-en-ciel",
+    "type": "manifestation"
+  },
+  {
+    "id": "AUTHOR_REAL",
+    "name": "Auteur réel",
+    "type": "real_world_creator"
+  },
+  {
+    "id": "AUTHOR_HW",
+    "name": "L'Auteur (Hello World)",
+    "type": "diegetic_meta_character"
+  },
+  {
+    "id": "PI",
+    "name": "π",
+    "type": "mathematical_metaphysical_structure"
+  },
+  {
+    "id": "AIME",
+    "name": "AIME",
+    "type": "metaphysical_counterforce"
+  },
+  {
+    "id": "PRIMORDIAL_FORM",
+    "name": "Forme primordiale",
+    "type": "metaphysical_state"
+  },
+  {
+    "id": "CHRIST_FUNCTION",
+    "name": "Fonction Christ",
+    "type": "role"
+  },
+  {
+    "id": "GODS",
+    "name": "Dieux",
+    "type": "mythic_functions"
+  },
+  {
+    "id": "PLATFORM_KNOWLEDGE",
+    "name": "Plateforme de la connaissance",
+    "type": "mythic_composition"
+  },
+  {
+    "id": "PIERRE_CARREY",
+    "name": "Pierre Carrey",
+    "type": "diegetic_character"
+  }
+]

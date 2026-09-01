@@ -1,0 +1,549 @@
+[
+  {
+    "id": "C001",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "is_named_as",
+    "object": "contemporary name/personification of primordial creative principle",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-001"
+  },
+  {
+    "id": "C002",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "causes",
+    "object": "primordial rupture/division",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-001"
+  },
+  {
+    "id": "C003",
+    "subject": "PRIMORDIAL_FORM",
+    "predicate": "is_illustrated_by",
+    "object": "perfect infinite balanced circle",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C004",
+    "subject": "PRIMORDIAL_FORM",
+    "predicate": "does_not_presuppose",
+    "object": "physical space",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C005",
+    "subject": "PI",
+    "predicate": "emerges_from",
+    "object": "circumference/diameter relation after primordial division",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C006",
+    "subject": "PI",
+    "predicate": "unfolds_as",
+    "object": "universe continuing to calculate/resolve",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-001"
+  },
+  {
+    "id": "C007",
+    "subject": "AIME",
+    "predicate": "arises_as",
+    "object": "equal counterforce to rupture",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-001"
+  },
+  {
+    "id": "C008",
+    "subject": "universe",
+    "predicate": "repeats",
+    "object": "primordial pattern fractally with mutation",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C009",
+    "subject": "universe",
+    "predicate": "has_geometry",
+    "object": "progressive circularity",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C010",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "exists_beyond",
+    "object": "ordinary linear time and space",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C011",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "is_echoed_as",
+    "object": "later mutations of the Pi pattern",
+    "layer": "METAPHYSICAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C020",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "symbolic_model",
+    "object": "white light integrating differentiated divine colors",
+    "layer": "MYTHIC",
+    "status": "CANON",
+    "decision": "D-002"
+  },
+  {
+    "id": "C021",
+    "subject": "GODS",
+    "predicate": "symbolic_model",
+    "object": "differentiated colors/functions",
+    "layer": "MYTHIC",
+    "status": "CANON",
+    "decision": "D-002"
+  },
+  {
+    "id": "C022",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "meets",
+    "object": "gods across known mythologies",
+    "layer": "MYTHIC",
+    "status": "CANON",
+    "decision": "D-002"
+  },
+  {
+    "id": "C023",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "catalyzes",
+    "object": "divine actualization",
+    "layer": "MYTHIC",
+    "status": "CANON",
+    "decision": "D-002"
+  },
+  {
+    "id": "C024",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "does_not_impose",
+    "object": "doctrine on gods",
+    "layer": "MYTHIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C025",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "does_not_require",
+    "object": "obedience/debt from gods",
+    "layer": "MYTHIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C026",
+    "subject": "GODS",
+    "predicate": "answer_call_because",
+    "object": "trust accumulated through non-dominating encounters",
+    "layer": "MYTHIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C027",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "calls_or_mandates",
+    "object": "PLATFORM_KNOWLEDGE",
+    "layer": "MYTHIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C030",
+    "subject": "CHRIST_FUNCTION",
+    "predicate": "includes",
+    "object": "Love, liberation, systemic transformation, equity, equality, better world",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-003"
+  },
+  {
+    "id": "C031",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "fulfills",
+    "object": "CHRIST_FUNCTION",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-003"
+  },
+  {
+    "id": "C032",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "is_not",
+    "object": "Jesus",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-003"
+  },
+  {
+    "id": "C033",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "is_not",
+    "object": "reincarnation of Jesus",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-003"
+  },
+  {
+    "id": "C034",
+    "subject": "demiurge_term",
+    "predicate": "status",
+    "object": "deprecated as primary KK label",
+    "layer": "AUTHORIAL",
+    "status": "CANON",
+    "decision": "D-011"
+  },
+  {
+    "id": "C040",
+    "subject": "REJEAN",
+    "predicate": "primary_function",
+    "object": "technical architect/technologist behind scenes",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-006"
+  },
+  {
+    "id": "C041",
+    "subject": "COLIN",
+    "predicate": "primary_function",
+    "object": "prison/systemic exclusion/co-design phase",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-006"
+  },
+  {
+    "id": "C042",
+    "subject": "KK_PERSONA",
+    "predicate": "primary_function",
+    "object": "public mobilizer/artist/performer/explorer",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-006"
+  },
+  {
+    "id": "C043",
+    "subject": "COLIN",
+    "predicate": "incarcerated_for",
+    "object": "pharmacy break-in attempting to save son",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-004"
+  },
+  {
+    "id": "C044",
+    "subject": "COLIN",
+    "predicate": "did_not",
+    "object": "strike police officer in current canon",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-004"
+  },
+  {
+    "id": "C045",
+    "subject": "police_strike_story",
+    "predicate": "status",
+    "object": "superseded/legacy or Colin-reported version",
+    "layer": "LEGACY",
+    "status": "SUPERSEDED",
+    "decision": "D-004"
+  },
+  {
+    "id": "C046",
+    "subject": "REJEAN",
+    "predicate": "motivated_by",
+    "object": "death of son as transformation engine",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C047",
+    "subject": "COLIN",
+    "predicate": "allies_with",
+    "object": "people most excluded by system",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C048",
+    "subject": "COLIN",
+    "predicate": "transforms",
+    "object": "lived problems into collective intelligence/design",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C049",
+    "subject": "COLIN",
+    "predicate": "is_related_to",
+    "object": "Kristal Farms architecture in Konvergence",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C050",
+    "subject": "KK_PERSONA",
+    "predicate": "protects",
+    "object": "separation between author identity and public intervention",
+    "layer": "REAL_WORLD",
+    "status": "CANON",
+    "decision": "D-008"
+  },
+  {
+    "id": "C051",
+    "subject": "KK_PERSONA",
+    "predicate": "enables",
+    "object": "audacity and freedom of action",
+    "layer": "REAL_WORLD",
+    "status": "CANON",
+    "decision": "D-008"
+  },
+  {
+    "id": "C052",
+    "subject": "KK_PERSONA",
+    "predicate": "enables",
+    "object": "right to fail/correct as character",
+    "layer": "REAL_WORLD",
+    "status": "CANON",
+    "decision": "D-008"
+  },
+  {
+    "id": "C053",
+    "subject": "KK_PERSONA",
+    "predicate": "translates",
+    "object": "technical/systemic principles into scenes and examples",
+    "layer": "PEDAGOGICAL",
+    "status": "CANON",
+    "decision": "D-008"
+  },
+  {
+    "id": "C054",
+    "subject": "KK_PERSONA",
+    "predicate": "acts_as",
+    "object": "explorer/model for better future and liberation from domination",
+    "layer": "PEDAGOGICAL",
+    "status": "CANON",
+    "decision": "D-008"
+  },
+  {
+    "id": "C060",
+    "subject": "NINJA",
+    "predicate": "relationship_to_KK",
+    "object": "real but deliberately weak prior manifestation/incarnation link",
+    "layer": "MYTHIC",
+    "status": "CANON",
+    "decision": "D-007"
+  },
+  {
+    "id": "C061",
+    "subject": "NINJA",
+    "predicate": "demonstrates",
+    "object": "pattern can mutate by era while retaining benevolent essence",
+    "layer": "SYMBOLIC",
+    "status": "CANON",
+    "decision": "D-007"
+  },
+  {
+    "id": "C062",
+    "subject": "NINJA",
+    "predicate": "leaves_after",
+    "object": "helping parties reach peace",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C063",
+    "subject": "NINJA",
+    "predicate": "prepares_public_for",
+    "object": "future deposition/disappearance of Rejean/KK",
+    "layer": "PEDAGOGICAL",
+    "status": "CANON",
+    "decision": "D-007"
+  },
+  {
+    "id": "C064",
+    "subject": "KK_PERSONA",
+    "predicate": "may_be_reused_by",
+    "object": "future people with mutations",
+    "layer": "AUTHORIAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C065",
+    "subject": "reuse_license",
+    "predicate": "status",
+    "object": "unresolved",
+    "layer": "AUTHORIAL",
+    "status": "UNRESOLVED"
+  },
+  {
+    "id": "C070",
+    "subject": "Hello World",
+    "predicate": "is",
+    "object": "analytical post-mortem/autopsy of KK configuration",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-005"
+  },
+  {
+    "id": "C071",
+    "subject": "Hello World",
+    "predicate": "does_not_establish",
+    "object": "physical/cosmic death of KK principle",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-005"
+  },
+  {
+    "id": "C072",
+    "subject": "Hello World",
+    "predicate": "contains_no",
+    "object": "body establishing death",
+    "layer": "DIEGETIC",
+    "status": "CANON",
+    "decision": "D-005"
+  },
+  {
+    "id": "C073",
+    "subject": "AUTHOR_HW",
+    "predicate": "exists_only_as_character_in",
+    "object": "Hello World",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C074",
+    "subject": "AUTHOR_HW",
+    "predicate": "is_not",
+    "object": "general alias of King Klown",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C075",
+    "subject": "PIERRE_CARREY",
+    "predicate": "traces",
+    "object": "provenance to AUTHOR_HW",
+    "layer": "DIEGETIC",
+    "status": "CANON"
+  },
+  {
+    "id": "C080",
+    "subject": "AUTHOR_REAL",
+    "predicate": "creates",
+    "object": "King Klown character/persona",
+    "layer": "REAL_WORLD",
+    "status": "CANON",
+    "decision": "D-009"
+  },
+  {
+    "id": "C081",
+    "subject": "KK_PRINCIPLE",
+    "predicate": "creates_conditions_for",
+    "object": "existence of AUTHOR_REAL through universe",
+    "layer": "METAPHYSICAL",
+    "status": "CANON",
+    "decision": "D-009"
+  },
+  {
+    "id": "C082",
+    "subject": "fictional_son_death",
+    "predicate": "is",
+    "object": "exaggeration of unspecified real author experience",
+    "layer": "REAL_WORLD",
+    "status": "CANON"
+  },
+  {
+    "id": "C083",
+    "subject": "AUTHOR_REAL",
+    "predicate": "is_not",
+    "object": "AUTHOR_HW",
+    "layer": "REAL_WORLD",
+    "status": "CANON"
+  },
+  {
+    "id": "C090",
+    "subject": "Pi_v13",
+    "predicate": "fixed_sequence",
+    "object": "M BIEN GIHECEF JNON B0UM SIZE",
+    "layer": "SOURCE_EXPLICIT",
+    "status": "CANON"
+  },
+  {
+    "id": "C091",
+    "subject": "Pi_v13",
+    "predicate": "frames_claim_as",
+    "object": "local immanent structure not message/design proof",
+    "layer": "SOURCE_EXPLICIT",
+    "status": "CANON"
+  },
+  {
+    "id": "C092",
+    "subject": "GSF",
+    "predicate": "current_creator_meaning",
+    "object": "MAL/deconstruction/masculine pole/Joseph lens",
+    "layer": "AUTHORIAL",
+    "status": "CANON",
+    "decision": "D-012"
+  },
+  {
+    "id": "C093",
+    "subject": "GIHECEF",
+    "predicate": "source_meaning",
+    "object": "divider/processor/transformator; Joseph lens",
+    "layer": "SOURCE_EXPLICIT",
+    "status": "CANON"
+  },
+  {
+    "id": "C094",
+    "subject": "GSF_vs_GIHECEF",
+    "predicate": "status",
+    "object": "needs normalization",
+    "layer": "AUTHORIAL",
+    "status": "UNRESOLVED",
+    "decision": "D-012"
+  },
+  {
+    "id": "C095",
+    "subject": "JNON",
+    "predicate": "current_meaning",
+    "object": "feminine/Junon/assembler-reuniter",
+    "layer": "AUTHORIAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C096",
+    "subject": "B0UM",
+    "predicate": "current_additional_meaning",
+    "object": "birth/child",
+    "layer": "AUTHORIAL",
+    "status": "CANON"
+  },
+  {
+    "id": "C100",
+    "subject": "technology_detail",
+    "predicate": "delegates_to",
+    "object": "initkoa.org specialized Context Packs",
+    "layer": "INSTITUTIONAL",
+    "status": "CANON",
+    "decision": "D-010"
+  },
+  {
+    "id": "C101",
+    "subject": "KK_cosmic_status",
+    "predicate": "does_not_grant",
+    "object": "automatic institutional sovereignty",
+    "layer": "INSTITUTIONAL",
+    "status": "CANON"
+  }
+]

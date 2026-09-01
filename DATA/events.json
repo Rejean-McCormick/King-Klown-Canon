@@ -1,0 +1,71 @@
+[
+  {
+    "id": "E001",
+    "name": "Rupture primordiale",
+    "layer": "METAPHYSICAL",
+    "participants": [
+      "KK_PRINCIPLE",
+      "PRIMORDIAL_FORM",
+      "PI",
+      "AIME"
+    ]
+  },
+  {
+    "id": "E010",
+    "name": "Rencontres divines",
+    "layer": "MYTHIC",
+    "participants": [
+      "KK_PRINCIPLE",
+      "GODS"
+    ],
+    "temporal": "non-linear / transhistorical"
+  },
+  {
+    "id": "E020",
+    "name": "Appel pour la Plateforme de la connaissance",
+    "layer": "MYTHIC",
+    "participants": [
+      "KK_PRINCIPLE",
+      "GODS",
+      "PLATFORM_KNOWLEDGE"
+    ]
+  },
+  {
+    "id": "E030",
+    "name": "Effraction pharmacie",
+    "layer": "DIEGETIC",
+    "participants": [
+      "REJEAN",
+      "COLIN"
+    ],
+    "effect": "incarceration"
+  },
+  {
+    "id": "E031",
+    "name": "Mort du fils de Réjean",
+    "layer": "DIEGETIC",
+    "participants": [
+      "REJEAN"
+    ],
+    "function": "transformation motive"
+  },
+  {
+    "id": "E040",
+    "name": "Prison / Colin Row",
+    "layer": "DIEGETIC",
+    "participants": [
+      "COLIN"
+    ],
+    "function": "excluded voices -> collective capacity"
+  },
+  {
+    "id": "E050",
+    "name": "Hello World post-mortem",
+    "layer": "DIEGETIC",
+    "participants": [
+      "PIERRE_CARREY",
+      "AUTHOR_HW"
+    ],
+    "note": "analytical autopsy, no body"
+  }
+]

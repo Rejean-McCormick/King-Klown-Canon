@@ -1,0 +1,85 @@
+{
+  "repo": "king-klown-mega-repo",
+  "version": "0.1.0",
+  "generated_on": "2026-09-01",
+  "human_entrypoint": "START_HERE.md",
+  "ai_entrypoint": "CANON/00_INVARIANTS.md",
+  "scope": "mythology, metaphysics, storyline, identity, works, pedagogy, cultural interface; technology only superficial",
+  "authority_order": [
+    "creator_clarification",
+    "decision",
+    "canon",
+    "current_source",
+    "working_source",
+    "legacy",
+    "interpretation"
+  ],
+  "canonical_docs": [
+    "CANON/00_INVARIANTS.md",
+    "CANON/01_ONTOLOGY.md",
+    "CANON/02_COSMOGENESIS.md",
+    "CANON/03_PI_AIME_CIRCLE.md",
+    "CANON/04_FUNCTIONS.md",
+    "CANON/05_GODS.md",
+    "CANON/06_CHRIST_FUNCTION.md",
+    "CANON/07_IDENTITIES_MANIFESTATIONS.md",
+    "CANON/08_STORYLINE.md",
+    "CANON/09_COLIN_ROW.md",
+    "CANON/10_PUBLIC_PERSONA.md",
+    "CANON/11_AUTHOR_AUTEUR.md",
+    "CANON/12_WORKS_MAP.md",
+    "CANON/13_TRANSMISSION_WITHDRAWAL.md",
+    "CANON/14_EPISTEMIC_LAYERS.md",
+    "CANON/15_UNRESOLVED.md",
+    "CANON/16_SUPERSEDED.md"
+  ],
+  "generated_packs": {
+    "KK_CORE": [
+      "CANON/00_INVARIANTS.md",
+      "CANON/01_ONTOLOGY.md",
+      "CANON/04_FUNCTIONS.md",
+      "CANON/08_STORYLINE.md",
+      "CANON/14_EPISTEMIC_LAYERS.md",
+      "CANON/15_UNRESOLVED.md"
+    ],
+    "KK_METAPHYSICS": [
+      "CANON/00_INVARIANTS.md",
+      "CANON/01_ONTOLOGY.md",
+      "CANON/02_COSMOGENESIS.md",
+      "CANON/03_PI_AIME_CIRCLE.md",
+      "CANON/05_GODS.md",
+      "CANON/06_CHRIST_FUNCTION.md",
+      "CANON/14_EPISTEMIC_LAYERS.md"
+    ],
+    "KK_STORYLINE": [
+      "CANON/00_INVARIANTS.md",
+      "CANON/07_IDENTITIES_MANIFESTATIONS.md",
+      "CANON/08_STORYLINE.md",
+      "CANON/09_COLIN_ROW.md",
+      "CANON/10_PUBLIC_PERSONA.md",
+      "CANON/11_AUTHOR_AUTEUR.md",
+      "CANON/12_WORKS_MAP.md",
+      "CANON/13_TRANSMISSION_WITHDRAWAL.md"
+    ],
+    "KK_FULL": [
+      "CANON/00_INVARIANTS.md",
+      "CANON/01_ONTOLOGY.md",
+      "CANON/02_COSMOGENESIS.md",
+      "CANON/03_PI_AIME_CIRCLE.md",
+      "CANON/04_FUNCTIONS.md",
+      "CANON/05_GODS.md",
+      "CANON/06_CHRIST_FUNCTION.md",
+      "CANON/07_IDENTITIES_MANIFESTATIONS.md",
+      "CANON/08_STORYLINE.md",
+      "CANON/09_COLIN_ROW.md",
+      "CANON/10_PUBLIC_PERSONA.md",
+      "CANON/11_AUTHOR_AUTEUR.md",
+      "CANON/12_WORKS_MAP.md",
+      "CANON/13_TRANSMISSION_WITHDRAWAL.md",
+      "CANON/14_EPISTEMIC_LAYERS.md",
+      "CANON/15_UNRESOLVED.md",
+      "CANON/16_SUPERSEDED.md"
+    ]
+  },
+  "external_context_pack_catalog": "https://initkoa.org/technology/context-packs"
+}
