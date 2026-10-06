@@ -1,0 +1,136 @@
+SmartSnap snapshot file index
+Files included: 131
+
+.github/workflows/validate.yml
+.gitignore
+archive/README.md
+CANON/00_INVARIANTS.md
+CANON/01_ONTOLOGY.md
+CANON/02_COSMOGENESIS.md
+CANON/03_PI_AIME_CIRCLE.md
+CANON/04_FUNCTIONS.md
+CANON/05_GODS.md
+CANON/06_CHRIST_FUNCTION.md
+CANON/07_IDENTITIES_MANIFESTATIONS.md
+CANON/08_STORYLINE.md
+CANON/09_COLIN_ROW.md
+CANON/10_PUBLIC_PERSONA.md
+CANON/11_AUTHOR_AUTEUR.md
+CANON/12_WORKS_MAP.md
+CANON/13_TRANSMISSION_WITHDRAWAL.md
+CANON/14_EPISTEMIC_LAYERS.md
+CANON/15_UNRESOLVED.md
+CANON/16_SUPERSEDED.md
+CHANGELOG.md
+CONTRIBUTING.md
+CORPUS/asile/asile_v2_source.md
+CORPUS/asile/README.md
+CORPUS/colin-row/00_CANONICAL_STATE_source.md
+CORPUS/colin-row/11_CANON_DECISIONS_V3_source.md
+CORPUS/colin-row/README.md
+CORPUS/creator-clarifications/2026-09-01.md
+CORPUS/hacking-reality/selected_KK_extracts.md
+CORPUS/hello-world/current-canon/01_CURRENT_CANON.md
+CORPUS/hello-world/current-canon/02_ALBUM_THESIS.md
+CORPUS/hello-world/current-canon/03_NARRATIVE_THREADS.md
+CORPUS/hello-world/current-canon/04_VOICE_ARCHITECTURE.md
+CORPUS/hello-world/current-canon/05_TRACK_ARCHITECTURE.md
+CORPUS/hello-world/current-canon/06_LYRICAL_LANGUAGE.md
+CORPUS/hello-world/current-canon/07_SONIC_LANGUAGE.md
+CORPUS/hello-world/current-canon/08_MOTIFS_AND_RECURSION.md
+CORPUS/hello-world/current-canon/09_COSMOLOGY_AND_TEMPORAL_GEOMETRY.md
+CORPUS/hello-world/current-canon/10_AUTHOR_AND_FINAL_BOUNDARY.md
+CORPUS/hello-world/current-canon/11_CONSTRUCTION_PRINCIPLES.md
+CORPUS/hello-world/current-canon/12_CONSTRAINTS.md
+CORPUS/hello-world/current-canon/13_RAG_INDEX.md
+CORPUS/hello-world/current-canon/lyrics/01_LA_DERNIERE_TRACE_CONNUE.md
+CORPUS/hello-world/current-canon/lyrics/02_SURFACE.md
+CORPUS/hello-world/current-canon/lyrics/03_COUTURES.md
+CORPUS/hello-world/current-canon/lyrics/04_LE_FOU.md
+CORPUS/hello-world/current-canon/lyrics/05_NON_IDENTIQUE.md
+CORPUS/hello-world/current-canon/lyrics/06_PROVENANCE.md
+CORPUS/hello-world/current-canon/lyrics/07_REJEAN.md
+CORPUS/hello-world/current-canon/lyrics/08_AVANT_LES_DIEUX.md
+CORPUS/hello-world/current-canon/lyrics/09_LE_MANDAT.md
+CORPUS/hello-world/current-canon/lyrics/10_SAUVE_SON_AME.md
+CORPUS/hello-world/current-canon/lyrics/11_AUCUN_DOSSIER_ULTERIEUR.md
+CORPUS/hello-world/current-canon/lyrics/12_HELLO_WORLD.md
+CORPUS/hello-world/current-canon/manifest.json
+CORPUS/hello-world/current-canon/README.md
+CORPUS/hello-world/README.md
+CORPUS/konvergence/README.md
+CORPUS/machine-a-rires/description_complete_source.md
+CORPUS/machine-a-rires/README.md
+CORPUS/mythos-gods/Amaterasu Le spectre de la vérité 15709637d3f78094a23efd06bf22203d.md
+CORPUS/mythos-gods/Anansi le fil effiloché 15709637d3f78029aa82c63013073d12.md
+CORPUS/mythos-gods/Anubis les écailles réinventées 15709637d3f780a599eac93a04d5cb1e.md
+CORPUS/mythos-gods/Aïda Éloïse et la Danse des Turbines 15f09637d3f780fbaae2f6d1336dfc64.md
+CORPUS/mythos-gods/Coyote Le chant des oubliés 15709637d3f780e296d3dea4112daeac.md
+CORPUS/mythos-gods/Dionysos Le calice débordant 15709637d3f780dfbecdfdf408b23e6e.md
+CORPUS/mythos-gods/Elias, l’empathe bcfdd846c1b5402fa38977987a407457.md
+CORPUS/mythos-gods/Gabriel Lajoie 16509637d3f78017994bc8efc65a1a44.md
+CORPUS/mythos-gods/Kokopelli La mélodie du renouveau 15709637d3f780e5a18ff378c4db8c5d.md
+CORPUS/mythos-gods/Legba le premier pas du voyageur 15709637d3f7806e98f7eb28cccf0075.md
+CORPUS/mythos-gods/Loki La danse du chaos 15709637d3f7804f8d67c728c6949f3c.md
+CORPUS/mythos-gods/Morrigan les cendres et la graine 15709637d3f7801bb44dca40b832f097.md
+CORPUS/mythos-gods/Mythos King Klown 14d09637d3f780c894d4f4f3eeac5dc6.md
+CORPUS/mythos-gods/Odin Les fissures du Père de tous 15709637d3f780788765f38c22fcb16f.md
+CORPUS/mythos-gods/Pelé la flamme qui crée 15709637d3f780e1a82cfc24b8f90d2d.md
+CORPUS/mythos-gods/Prométhée L'étincelle et l'ombre 15709637d3f78096a92cce1065ce67fa.md
+CORPUS/mythos-gods/Quetzalcoatl la danse des ondulations 15709637d3f7803eb5d0c21802a717f2.md
+CORPUS/mythos-gods/Raven le gardien des ombres et de la lumière 15709637d3f7808ea8ecf7b37ccf8702.md
+CORPUS/mythos-gods/Sun Wukong L'étoile et la tempête 15709637d3f78003bec1d44377c69b80.md
+CORPUS/mythos-gods/Tezcatlipoca le bord du miroir 15709637d3f7808a9b7fe2f8065ef12f.md
+CORPUS/mythos-gods/Thot la rivière de la connaissance 15709637d3f780129b7bf7c0842529b8.md
+CORPUS/ninja-arc-en-ciel/README.md
+CORPUS/ninja-arc-en-ciel/source_lyrics.md
+CORPUS/pi/Pi_v13.md
+CORPUS/pi/README.md
+CORPUS/platform-of-knowledge/platform-of-knowledge_source.md
+CORPUS/raoul/README.md
+CORPUS/README.md
+DATA/claims.json
+DATA/entities.json
+DATA/events.json
+DATA/README.md
+DATA/relations.json
+DATA/validation_questions.json
+DATA/works.json
+DECISIONS/D-001-PRIMORDIAL-PRINCIPLE.md
+DECISIONS/D-002-GODS-WHITE-LIGHT.md
+DECISIONS/D-003-CHRIST-ROLE.md
+DECISIONS/D-004-COLIN-INCARCERATION.md
+DECISIONS/D-005-HELLO-WORLD-POSTMORTEM.md
+DECISIONS/D-006-REJEAN-COLIN-KK-MODES.md
+DECISIONS/D-007-NINJA-TRANSMISSION.md
+DECISIONS/D-008-PUBLIC-PERSONA.md
+DECISIONS/D-009-AUTHOR-RECURSION.md
+DECISIONS/D-010-TECH-SCOPE.md
+DECISIONS/D-011-DEMIURGE-TERM.md
+DECISIONS/D-012-PI-MAL-GSF.md
+DECISIONS/README.md
+EXTERNAL/CONTEXT_PACKS.md
+GENERATED/context-packs/KK_CORE.md
+GENERATED/context-packs/KK_FULL.md
+GENERATED/context-packs/KK_METAPHYSICS.md
+GENERATED/context-packs/KK_STORYLINE.md
+GENERATED/knowledge-graph.md
+GENERATED/README.md
+GENERATED/source-index.md
+GENERATED/timelines.md
+MANIFEST.json
+README.md
+REPO_MAP.md
+RIGHTS.md
+SCOPE.md
+SmartSnap.pyw
+START_HERE.md
+tools/build_all.py
+tools/build_context_packs.py
+tools/build_graph.py
+tools/build_source_index.py
+tools/build_timelines.py
+tools/lint_canon.py
+tools/README.md
+
+Index file: SNAPSHOT_INDEX.txt

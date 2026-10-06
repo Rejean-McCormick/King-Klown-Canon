@@ -26,7 +26,6 @@
 | `CORPUS/hello-world/current-canon/11_CONSTRUCTION_PRINCIPLES.md` | 1722 | `301a6ccee35d22c71b569d5ebda52ce7773715ba1d9ca03496f2da75600c4716` |
 | `CORPUS/hello-world/current-canon/12_CONSTRAINTS.md` | 1938 | `0ab7cb8344ce24e04069e46399082df42be44bec3823ed2eb39a0464ec57145a` |
 | `CORPUS/hello-world/current-canon/13_RAG_INDEX.md` | 1203 | `e61c2b4260999907e1c74615ef2d8096e4815c5e98c540c5e7f48c60758d6b1c` |
-| `CORPUS/hello-world/current-canon/GitSink.bat` | 781 | `15b0af32d211ff210de0ed87eb4b374cf41f9302d92baf82a464a518ffe2c97e` |
 | `CORPUS/hello-world/current-canon/README.md` | 9033 | `c343925eb9c6142869a621649d31d349a46455a48d83dfa26bc99a2dfe647252` |
 | `CORPUS/hello-world/current-canon/lyrics/01_LA_DERNIERE_TRACE_CONNUE.md` | 1357 | `e483fd1cea3aebbf076135d35d9ee16c6de6296d0010bcca6af27aa8a4015162` |
 | `CORPUS/hello-world/current-canon/lyrics/02_SURFACE.md` | 1155 | `c03c07f0bf1647b935115c2d029d90c66efdcbb22f4fbf4f2fac838077ca0b7f` |
@@ -41,7 +40,6 @@
 | `CORPUS/hello-world/current-canon/lyrics/11_AUCUN_DOSSIER_ULTERIEUR.md` | 1057 | `d1adfbad9c5349e3bbc2a7a3ac594f32661cbfbd264208d2eefa67700e96e8be` |
 | `CORPUS/hello-world/current-canon/lyrics/12_HELLO_WORLD.md` | 1693 | `12eb3eb130c99bbfc12a4b934ac529c668c53d0b6b9eb8aa43452e2d8f06dc63` |
 | `CORPUS/hello-world/current-canon/manifest.json` | 965 | `e6374073ee27acb5b6b040831cea370771b9d1da2647addb401f86a3c10e7d8a` |
-| `CORPUS/konvergence/Konvergence_v4_FR_source.pdf` | 1076920 | `5a52875930217d6f6d35557884e42f35622987eec92ee8503dcd11b39611f0e8` |
 | `CORPUS/konvergence/README.md` | 302 | `56a4187d71e80c6308c4f32d9e7c56987c2de617c0b51ef1e4f214e8ccd9df27` |
 | `CORPUS/machine-a-rires/README.md` | 186 | `a59efe039799ed89b9e232338996a06cc36edbca92ffc3532d1bca641f49fa3b` |
 | `CORPUS/machine-a-rires/description_complete_source.md` | 27727 | `29c7d9f73df4b20224844fa72b061dcfc76b8dc789480b09423836e86000da6a` |
