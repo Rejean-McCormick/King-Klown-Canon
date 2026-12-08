@@ -6,7 +6,7 @@ rows=[]
 for p in sorted(base.rglob('*')):
     if p.is_file():
         data=p.read_bytes()
-        rows.append((str(p.relative_to(ROOT)),len(data),hashlib.sha256(data).hexdigest()))
+        rows.append((p.relative_to(ROOT).as_posix(),len(data),hashlib.sha256(data).hexdigest()))
 lines=['# Source index — vue générée','', '> GENERATED FILE — do not edit manually.','', '| Path | Bytes | SHA-256 |','|---|---:|---|']
 for path,size,h in rows:
     lines.append(f'| `{path}` | {size} | `{h}` |')
